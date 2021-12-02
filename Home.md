@@ -46,6 +46,5 @@ nBoot is a all-in-one netboot diskless server, include:
 
 ## Links
   - [System Requirements](https://github.com/os-virt/nboot/wiki/System-Requirements)
-  - Download
+  - [Download](https://drive.google.com/drive/folders/1NhjXsTQ1b0g8SMdH2N6fcIzUEd7BYSvf?usp=sharing)
   - Installation
-
