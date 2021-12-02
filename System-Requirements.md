@@ -1,4 +1,4 @@
-# System Requirments
+# System Requirements
 
 ## Server
 ### x86_64
