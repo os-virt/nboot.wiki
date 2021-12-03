@@ -23,3 +23,13 @@
   | `nboot start`   | start server |
   | `nboot stop`    | stop server  |
   | `nboot manager` | run manager  |
+
+## Initialization wizard
+Login local server without password, or remote server with default password `nboot`
+
+### Select Path
+
+### Create or Open Disk Image
+
+### Config Auto-Add
+ 
