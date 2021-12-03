@@ -13,6 +13,7 @@
   Uploader will check package matching also.
 
 ## Install server
+### Linux Server
   `[~]# sh nboot-<edition>-<version>-<arch>-<buildno>.run`
 
   after install success, use `nboot` command to check status and run manager.
@@ -24,8 +25,16 @@
   | `nboot stop`    | stop server  |
   | `nboot manager` | run manager  |
 
+### Windows server
+  _**Windows server for testing purpose, Linux is recommended**_
+
+  extract .zip package and run `nbsvc.exe`
+
+  Hint: install & uninstall service require administrator privilege.
+
+
 ## Initialization wizard
-Login local server without password, or remote server with default password `nboot`
+Login local server without password, or remote server with default password _**nboot**_
 
 ### Select Path
 
